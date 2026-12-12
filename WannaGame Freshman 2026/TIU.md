@@ -81,7 +81,7 @@ But it's quickly failed due to `dir` and `dbfilename` both being `protected conf
 When we look back inside `init.py`, we can see how the flag was put inside `flags`, by using `hset` of Redis
 
 >def main():
-
+>
 >    client = redis.Redis.from_url(REDIS_URL, decode_responses=True)
 >
 >
