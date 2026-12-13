@@ -43,7 +43,7 @@ After the contest, I found out that there was an easier solution, the blocked li
 
 ### Final payloads
 
-a'/**/union/**/select/**/null,null,null,flag/**/from/**/users;--/**/-
+a'/\*\*/union/\*\*/select/\*\*/null,null,null,flag/\*\*/from/\*\*/users;--/\*\*/-
 
 a'	union	select	null,null,null,flag	from	users;--	-
 
